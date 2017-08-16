@@ -13,4 +13,7 @@ UI Sleuth is a Xamarin.Forms debugging tool. If you’ve ever made a web site, i
 * Troubleshooting Guides
 * Code Contribution Guidelines
 
+# Docs
 
+* History
+* Getting Started
