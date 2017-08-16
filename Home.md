@@ -1,5 +1,11 @@
 Welcome to the UI Sleuth wiki home. Here you'll find information regarding many topics:
 
+# What is UI Sleuth?
+
+UI Sleuth is a Xamarin.Forms debugging tool. If you’ve ever made a web site, it’s similar to Microsoft’s F12 tools or Chrome Developer Tools. You can use it to efficiently track down layout issues, prototype a new design, and remotely control a device.
+
+# What will you find here?
+
 * How to suggest features
 * How to setup your development environment
 * How to create custom desktop type editors
