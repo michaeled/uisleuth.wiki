@@ -1,5 +1,10 @@
+### Xamarin Requirements
+
+* Xamarin.Forms 2.3.3.193+
+* [System Requirements](https://developer.xamarin.com/guides/cross-platform/getting_started/requirements/)
+
 ### Step 1
-Download the [desktop client](http://download.uisleuth.com.herokudns.com). Windows and macOS are supported.
+Download the [desktop client](http://download.uisleuth.com.herokudns.com). Windows 7+ 64bit and macOS 10.11+ are supported.
 
 ### Step 2
 
