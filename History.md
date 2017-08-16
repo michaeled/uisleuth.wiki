@@ -15,7 +15,7 @@ From start to finish, I worked on XenForms about 2 hours a day for over 9 months
 
 ## Re-branding and Re-platforming
 
-I love pretty user interfaces, and I was unhappy with the look of XenForms. So, changing the name wasn't enough; I had to rewrite the desktop app. I reviewed many desktop UI toolkits and selected Electron for many reasons:
+I love pretty user interfaces, and I was unhappy with the look of XenForms. So, changing the name wasn't enough; I had to rewrite the desktop app. I reviewed many desktop UI toolkits and selected Electron for many reasons.
 
 ### Time 
 I created UI Sleuth for fun, not profit. I have a few early morning hours to spend on the project, so I need to make every minute count. That means I want a framework with a large developer base, great documentation, and many available plugins that I can leverage.
