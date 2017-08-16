@@ -13,7 +13,7 @@ Many of the above features do not appear in UI Sleuth. If there's enough support
 
 From start to finish, I worked on XenForms about 2 hours a day for over 9 months before taking a break.
 
-## Choosing a UI Toolkit
+## Re-branding and Re-platforming
 
 I love pretty user interfaces, and I was unhappy with the look of XenForms. So, changing the name wasn't enough; I had to rewrite the desktop app. I reviewed many desktop UI toolkits and selected Electron for many reasons:
 
