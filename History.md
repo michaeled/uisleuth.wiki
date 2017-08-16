@@ -33,6 +33,6 @@ Electron.
 
 I want UI Sleuth to be more than a "UI Inspector." I can see it empowering best practice analyzers, UI automation engines, remote app viewer services, and more.
 
-The "design server" that empowered XenForms was used for UI Sleuth. Besides changing the namespace names, I hardly touched the mobile project when creating the new desktop app.
+The "design server" library that empowered XenForms was used for UI Sleuth. Besides renaming a few namespaces, I hardly touched the mobile project when creating the new desktop app.
 
-The desktop app communicates with your mobile app through WebSockets and a simple JSON protocol. Once you understand that, you know that desktop and mobile app aren't irrevocably tied together. Create your own client app that communicates with your app and have fun.
+The desktop client communicates with your mobile app via WebSockets and a simple JSON protocol. Once you understand that, you know that the desktop client and mobile app aren't irrevocably tied together. If you wanted to ditch the desktop client, go for it. Create a new, custom app that communicates with your mobile project server and have fun.
