@@ -2,7 +2,7 @@
 UI Sleuth requires Xamarin.Forms 2.3.3.193 or higher. Please review [Xamarin's software requirements](https://developer.xamarin.com/guides/cross-platform/getting_started/requirements/) for further information.
 
 ### Step 1
-Download the [Windows client](https://uisleuth-downloads.herokuapp.com/download/win32/) or [macOS Client](https://uisleuth-downloads.herokuapp.com/download/osx/). Windows 7+ 64bit and macOS 10.11+ are supported.
+Download the [Windows Desktop Client](https://uisleuth-downloads.herokuapp.com/download/win32/) or [macOS Desktop Client](https://uisleuth-downloads.herokuapp.com/download/osx/). Windows 7+ 64bit and macOS 10.11+ are supported.
 
 ### Step 2
 
