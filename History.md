@@ -9,7 +9,7 @@ However, XenForms had many merits:
 * Export changes to XAML (limited support)
 * Quickly upload code changes to the device without replacing entire app (limited supported; i.e. Xamarin Live Player)
 
-Many of the above features do not appear in UI Sleuth because they are too ambitious for me to complete with the amount of time I invest in the project.
+Many of the above features do not appear in UI Sleuth. If there's enough support, hopefully we can get these features added as a community.
 
 From start to finish, I worked on XenForms about 2 hours a day for over 9 months before taking a break.
 
