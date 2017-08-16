@@ -15,5 +15,13 @@ From start to finish, I worked on XenForms about 2 hours a day for over 9 months
 
 # Enter UI Sleuth
 
-I love pretty user interfaces, and I was unhappy with the look of XenForms. So, changing the name alone was not enough; I had to rewrite the desktop app.
+I love pretty user interfaces, and I was unhappy with the look of XenForms. So, changing the name wasn't enough; I had to rewrite the desktop app. I reviewed many desktop UI toolkits and selected Electron for many reasons:
 
+## Time 
+I created UI Sleuth for fun, not profit. I have a few early morning hours to spend on the project, so I need to make every minute count. That means I want a framework with a large developer base, great documentation, and many available plugins that I can leverage.
+
+## Flexibility
+I knew I would be creating many custom UI elements. I can't have a framework or lack of experience with it prevent me from realizing my ideas. Part of the fun of UI Sleuth was dreaming up new UI widgets that can enable a task (the ultrabar).
+
+## Cross platform
+Xamarin.Forms powers the UI of cross-platform apps. Thus, UI Sleuth should also run on many platforms. I tinkered with the idea of creating UI Sleuth as a Xamarin Studio plugin for a few weeks, but the lack of documentation and Windows support made that a non-starter. 
