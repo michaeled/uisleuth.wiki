@@ -2,6 +2,10 @@
 
 The Android Emulator uses the Quick Emulator (QEMU) hypervisor. By default, the guest OS is not directly accessible from the host or the external network. We have two options to bridge a connection between the development environment and android emulator.
 
+### Windows Prerequisite
+
+If you are running Microsoft Windows, you may need to enable the **Telnet Client** feature before issuing the following commands.
+
 ### Setting up redirection through the Emulator Console
 
 First, determine the console port number for the target emulator instance. For example, the console port number for the first emulator instance launched is 5554. Next, connect to the console of the target emulator instance, specifying its console port number, as follows:
