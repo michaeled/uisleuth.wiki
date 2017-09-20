@@ -1,0 +1,20 @@
+## Google's Android Emulator - Error Code 1006
+
+The Android Emulator uses the Quick Emulator (QEMU) hypervisor. By default, the guest OS is not directly accessible from the host or the external network. We have two options to bridge a connection between the development environment and android emulator.
+
+### Setting up redirection through the Emulator Console
+
+First, determine the console port number for the target emulator instance. For example, the console port number for the first emulator instance launched is 5554. Next, connect to the console of the target emulator instance, specifying its console port number, as follows:
+
+`telnet localhost 5554`
+
+Once connected, use the **redir **command to work with redirection. To add a redirection, use:
+
+`add tcp:<host-port>:<guest-port>`
+
+where <host-port> and <guest-port> set the mapping between your own machine and the emulated system, respectively.
+
+For example, the following command sets up a redirection that handles all incoming TCP connections to your host (development) machine on 127.0.0.1:9098 and will pass them through to the emulated system on 10.0.2.15:9099:
+
+`redir add tcp:9098:9099`
+
