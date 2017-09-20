@@ -4,7 +4,7 @@ The Android Emulator uses the Quick Emulator (QEMU) hypervisor. By default, the 
 
 ### Windows Prerequisite
 
-If you are running Microsoft Windows, you may need to enable the **Telnet Client** feature before issuing the following commands.
+If you are running Microsoft Windows, you may need to enable the **Telnet Client** feature before completing these instructions.
 
 ### Setting up redirection through the Emulator Console
 
