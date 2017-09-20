@@ -8,13 +8,19 @@ First, determine the console port number for the target emulator instance. For e
 
 `telnet localhost 5554`
 
-Once connected, use the **redir **command to work with redirection. To add a redirection, use:
+Once connected, use the `redir` command to work with redirection. To add a redirection, use:
 
 `add tcp:<host-port>:<guest-port>`
 
 where <host-port> and <guest-port> set the mapping between your own machine and the emulated system, respectively.
 
-For example, the following command sets up a redirection that handles all incoming TCP connections to your host (development) machine on 127.0.0.1:9098 and will pass them through to the emulated system on 10.0.2.15:9099:
+For example, the following command sets up a redirection that handles all incoming TCP connections to your host (development) machine on localhost:9098 and will pass them through to the emulated system on 10.0.2.15:9099:
 
 `redir add tcp:9098:9099`
+
+Back at UI Sleuth, click the **Manual Connection** tab. Connect to the address `localhost` and port `9098`.
+
+### Setting up redirection through adb
+
+The Android Debug Bridge (adb) tool provides port forwarding, an alternate way for you to set up network redirection. For more information, see [Forwarding Ports](https://developer.android.com/studio/command-line/adb.html#forwardports) in the adb documentation.
 
