@@ -24,7 +24,7 @@ The `redir` command is used to create a redirection. We issued the following com
 
 `redir add <protocol>:<host-port>:<guest-port>`
 
-where <protocol> is either tcp or udp, and <host-port> and <guest-port> set the mapping between your own machine and the emulated system, respectively.
+where `<protocol>` is either tcp or udp, and `<host-port>` and `<guest-port>` set the mapping between your own machine and the emulated system, respectively.
 
 ### Setting up redirection through adb
 
