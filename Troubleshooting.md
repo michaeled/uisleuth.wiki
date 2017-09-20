@@ -14,9 +14,9 @@ First, determine the console port number for the target emulator instance. For e
 
 Once connected, use the `redir` command to create a redirection.
 
-`redir add tcp:9098:9099`
+`redir add tcp:9099:9099`
 
-Back at UI Sleuth, click the **Manual Connection** tab. Connect to the address `localhost` and port `9098`.
+Back at UI Sleuth, click the **Manual Connection** tab. Connect to the address `localhost` and port `9099`.
 
 ### What just happened?
 
