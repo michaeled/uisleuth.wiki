@@ -38,4 +38,6 @@ Compile, deploy, and launch your app.
 ### Step 6
 Using the "Discovery" or "Manual Connection" tab, connect to your running mobile application.
 
-_Note. Ensure your devices are on the same network and can currently communicate._
+### Troubleshooting
+Ensure your devices are on the same network and they can communicate.
+If you are using Google's Android Emulator, you may need to follow the steps on the [[Troubleshooting Guide|Troubleshooting]].
