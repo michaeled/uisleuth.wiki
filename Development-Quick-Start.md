@@ -1,6 +1,6 @@
-# Running the Desktop Client
+## Desktop Client
 
-**1.** Restore node packages
+**1.** Restore Node.js packages
 
 Using your favorite shell, change your working directory to `Desktop/` and type the following:
 
@@ -8,7 +8,7 @@ Using your favorite shell, change your working directory to `Desktop/` and type 
 npm install
 ```
 
-**2.** Restore bower packages
+**2.** Restore Bower packages
 
 ```
 cd app/
@@ -21,3 +21,13 @@ bower install
 cd ..
 npm start
 ```
+
+### Generating an Executable
+
+If you would like to generate an executable **without** creating an installer, run the following commands at `Desktop/`:
+
+```
+npm run pack
+```
+
+This will produce an executable at `Desktop/dist/win-unpacked`.
