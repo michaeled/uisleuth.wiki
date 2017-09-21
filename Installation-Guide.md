@@ -39,5 +39,6 @@ Compile, deploy, and launch your app.
 Using the "Discovery" or "Manual Connection" tab, connect to your running mobile application.
 
 ### Troubleshooting
-Ensure your devices are on the same network and they can communicate.
+UI Sleuth can be used with an emulator or physical device. If you are unable to connect to your mobile application, ensure your development computer has network connectivity to your device.
+
 If you are using Google's Android Emulator, you may need to follow the steps on the [[Troubleshooting Guide|Troubleshooting]].
