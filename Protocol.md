@@ -1,4 +1,3 @@
-Overview
 The follow documentation describes the request-response JSON protocol used by UI Sleuth's design server.
 The protocol and workflow engine are implemented in C#. The solution is `Mobile/uisleuth.sln`.
 
