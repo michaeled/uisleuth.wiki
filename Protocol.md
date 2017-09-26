@@ -13,13 +13,16 @@ All requests and responses inherit from the `UIMessage` abstract type.
 * **nextSuggestedMessage** (optional) suggest the next message that should sent by the client.
 ---
 
-#### Response
+#### Request & Response
 
 All design server responses inherit from the `Response` abstract type.
 
 **Response**
 * **unhandledExceptionOccurred** true|false;
 * **exceptionMessage** (optional) description of error.
+
+All client requests inherit from the `Request` abstract type. It has no properties of its own.
+
 ---
 
 #### GetVisualTreeRequest
@@ -34,8 +37,8 @@ Retrieve the current page's visual element graph. Typically the first request af
 #### GetVisualTreeResponse
 
 The design server's response to `GetVisualTreeRequest`.
-* **root** (UIWidget) A `Xamarin.Forms.Page` instance.
-    * **id** (Guid)
+* **root** (`UIWidget`) A `Xamarin.Forms.Page` instance.
+    * **id** (`Guid`)
     * **type**
     * **fullTypeName**
     * **name**
