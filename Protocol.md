@@ -1,4 +1,4 @@
-## Overview
+Overview
 The follow documentation describes the request-response JSON protocol used by UI Sleuth's design server.
 The protocol and workflow engine are implemented in C#. The solution is `Mobile/uisleuth.sln`.
 
@@ -6,14 +6,14 @@ The protocol and workflow engine are implemented in C#. The solution is `Mobile/
 
 All requests and responses inherit from the `UIMessage` abstract type.
 
-**UIMessage**
+#### UIMessage
 * **time** (optional) The time the message was created, not sent.
 * **action** (required) The message's type. Similar to a function name.
 * **messageId** (optional) a unique identifier for a particular message instance.
 * **nextSuggestedMessage** (optional) suggest the next message that should sent by the client.
 ---
 
-**Response**
+#### Response
 
 All design server responses inherit from the `Response` abstract type.
 
@@ -22,17 +22,19 @@ All design server responses inherit from the `Response` abstract type.
 * **exceptionMessage** (optional) description of error.
 ---
 
-**GetVisualTreeRequest**
+#### GetVisualTreeRequest
 
 Retrieve the current page's visual element graph. Typically the first request after the connection handshake has completed. This request may be sent multiple times per execution.
 
-``` {action: "GetVisualTreeRequest"} ```
+```json
+{"action": "GetVisualTreeRequest"}
+```
 ---
 
-**GetVisualTreeResponse**
+#### GetVisualTreeResponse
 
 The design server's response to `GetVisualTreeRequest`.
-* *Root* (UIWidget) A `Xamarin.Forms.Page` instance.
+* **root** (UIWidget) A `Xamarin.Forms.Page` instance.
     * **id** (Guid)
     * **type**
     * **fullTypeName**
