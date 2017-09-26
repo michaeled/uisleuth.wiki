@@ -56,6 +56,63 @@ The design server's response to `GetVisualTreeRequest`.
     * **attachedProperties**
     * **events**
     
-
-
+```json
+{
+   "root":{
+      "id":"023b1a9b-13b9-42aa-8489-69b3e0292a04",
+      "type":"MainPage",
+      "fullTypeName":"App1.MainPage",
+      "name":null,
+      "isDatabound":false,
+      "canDelete":false,
+      "isLayout":true,
+      "isCell":false,
+      "allowsManyChildren":false,
+      "hasContentProperty":false,
+      "isContentPropertyViewType":false,
+      "contentPropertyTypeName":null,
+      "dimensions":{
+         "x":0,
+         "y":23.9,
+         "width":447.4,
+         "height":723.3
+      },
+      "children":[
+         {
+            "id":"3f1d278c-e6cf-4e74-8f62-5818dd560f46",
+            "type":"Label",
+            "fullTypeName":"Xamarin.Forms.Label",
+            "name":"Unknown",
+            "isDatabound":false,
+            "canDelete":true,
+            "isLayout":false,
+            "isCell":false,
+            "allowsManyChildren":false,
+            "hasContentProperty":true,
+            "isContentPropertyViewType":false,
+            "contentPropertyTypeName":"System.String",
+            "dimensions":{
+               "x":135,
+               "y":375.9,
+               "width":176.2,
+               "height":19
+            },
+            "children":[],
+            "properties":[],
+            "attachedProperties":null,
+            "events":[]
+         }
+      ],
+      "properties":[],
+      "attachedProperties":null,
+      "events":[]
+    },
+   "unhandledExceptionOccurred":false,
+   "exceptionMessage":null,
+   "time":"2017-09-26T08:29:40.869915-07:00",
+   "action":"GetVisualTreeResponse",
+   "messageId":"a2a6d2d9-d5ed-493a-a21b-eb1ca06b4a49",
+   "nextSuggestedMessage":null
+}
+```
 
